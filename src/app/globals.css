@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Palette sampled from the supplied logo/photography: dark chocolate + gold. Proposed for owner approval. */
+@theme {
+  --color-ink: #1a0f0a;
+  --color-roast: #2a1810;
+  --color-espresso: #3a2216;
+  --color-gold: #d9a85b;
+  --color-cream: #f4e9d8;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }

@@ -1,0 +1,173 @@
+[
+  {
+    "web": "/assets/brand/logo-temporary.webp",
+    "original": "My_Perfect_Coffee_Logo_Reference.png",
+    "width": 600,
+    "height": 443,
+    "kb": 20,
+    "cropped": true,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/campaigns/hero.webp",
+    "original": "My Perfect Coffee Branding Scene.png",
+    "width": 1600,
+    "height": 843,
+    "kb": 136,
+    "cropped": true,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/coffee/cafe-latte.webp",
+    "original": "Steaming Latte with Heart Art.png",
+    "width": 900,
+    "height": 900,
+    "kb": 93,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/coffee/cappuccino.webp",
+    "original": "Golden Latte Art on a Marble Countertop.png",
+    "width": 900,
+    "height": 900,
+    "kb": 95,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/coffee/espresso.webp",
+    "original": "My Perfect Coffee_ Four-Cup Café Collection.png",
+    "width": 720,
+    "height": 504,
+    "kb": 49,
+    "cropped": true,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/coffee/signature-coffee.webp",
+    "original": "My Perfect Coffee Moment.png",
+    "width": 900,
+    "height": 720,
+    "kb": 81,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/cold-drinks/iced-latte.webp",
+    "original": "Moody Café Iced Coffee Delight.png",
+    "width": 900,
+    "height": 900,
+    "kb": 119,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/cold-drinks/caramel-iced-latte.webp",
+    "original": "Caramel Iced Latte Café Glow.png",
+    "width": 900,
+    "height": 675,
+    "kb": 65,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/cold-drinks/iced-mocha.webp",
+    "original": "Premium Iced Mocha Delight.png",
+    "width": 900,
+    "height": 945,
+    "kb": 110,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/desserts/chocolate-cake.webp",
+    "original": "Decadent Chocolate Cake and Coffeehouse Charm.png",
+    "width": 900,
+    "height": 900,
+    "kb": 157,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/desserts/croissant.webp",
+    "original": "My Perfect Coffee Croissant Advertisement.png",
+    "width": 900,
+    "height": 641,
+    "kb": 135,
+    "cropped": true,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/products/desserts/blueberry-muffin.webp",
+    "original": "Freshly Baked Café Favorites.png",
+    "width": 430,
+    "height": 400,
+    "kb": 24,
+    "cropped": true,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/story/barista.webp",
+    "original": "03_about_us_banner.png",
+    "width": 756,
+    "height": 305,
+    "kb": 37,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/story/experience.webp",
+    "original": "04_customer_experience_banner.png",
+    "width": 760,
+    "height": 335,
+    "kb": 55,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/story/coffee-club.webp",
+    "original": "05_coffee_club_banner.png",
+    "width": 756,
+    "height": 335,
+    "kb": 44,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/campaigns/menu-teaser.webp",
+    "original": "02_menu_banner.png",
+    "width": 760,
+    "height": 305,
+    "kb": 45,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/packaging/brand-scene.webp",
+    "original": "ChatGPT Image Dec 28, 2026, 12_33_45 AM.webp",
+    "width": 1600,
+    "height": 900,
+    "kb": 185,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/campaigns/showcase.webp",
+    "original": "My Perfect Coffee Café Showcase (1).png",
+    "width": 1536,
+    "height": 1024,
+    "kb": 229,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  },
+  {
+    "web": "/assets/campaigns/cake-ad.webp",
+    "original": "Chocolate Cake Café Advertisement.png",
+    "width": 1536,
+    "height": 1024,
+    "kb": 235,
+    "cropped": false,
+    "status": "owner-supplied, pending owner approval"
+  }
+]
